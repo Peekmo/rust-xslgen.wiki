@@ -1,7 +1,7 @@
 Welcome to the official documentation of **XSLGen**
 
-What is it ?
-####
+# What is it ?
+
 If you already played with XSL templates, you know how painful & boring it is to always write markups.
 
 Let's change it ! With XSLgen you can write your program in a more common syntax and it will be translated into an XSL file.
