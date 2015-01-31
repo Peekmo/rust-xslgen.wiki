@@ -33,7 +33,7 @@ Amazing isn't it ? Let's have a look on this kind of xsl file :
 (It doesn't have any meaning)
 It will be translated in the following XSL
 
-```
+```XSL
 <?xml version="1.0" encoding="UTF-8"/>
 <xsl:stylesheet xsl="http://xsl" tif="http://tif" dc="http://dc" dcterms="http://dcterms">
     <xsl:output method="xml" omit-xml-declaration="no" indent="yes" encoding="UTF-8">
