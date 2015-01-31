@@ -6,7 +6,7 @@ If you already played with XSL templates, you know how painful & boring it is to
 
 Let's change it ! With XSLgen you can write your program in a more common syntax and it will be translated into an XSL file.
 
-Amazing isn't it ? Let's have a look on this kind of xsl file : 
+Amazing isn't it ? Let's have a look on this kind of xslgen file : 
 ```
 ?xml [version: "1.0", encoding: "UTF-8"]
 @stylesheet [ xsl: "http://xsl", tif: "http://tif", dc: "http://dc", dcterms: "http://dcterms" ] {
@@ -59,4 +59,6 @@ It will be translated in the following XSL
 ```
 
 WOW!!!! SO AMAZING !
+And you know what is the best thing ? INDENTATION DOESN'T MATTER !!!! NO semilicon, NO indentation !! OH YEAH Peekmo you're so genius !! (I know, I know)
+
 You wan't to know more about XSLGen syntax ? it will come later :) The project is currently in progress ! :)
