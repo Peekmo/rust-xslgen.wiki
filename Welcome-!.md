@@ -22,7 +22,7 @@ Amazing isn't it ? Let's have a look on this kind of xsl file :
             } elseif x = 5 and u = ??? {
                 @call-template [name:"test"]
             } else {
-                dc.author: "Me",
+                dc.author: "Me"
                 tif.multimedia: "What the fuck ?"
             }
         }
@@ -49,7 +49,7 @@ It will be translated in the following XSL
                     <xsl:call-template name="test"/>
                 </xsl:when>
                 <xsl:otherwise>
-                    <dc:author>Me,</dc:author>
+                    <dc:author>Me</dc:author>
                     <tif:multimedia>What the fuck ?</tif:multimedia>
                 </xsl:otherwise>
             </xsl:choose>
